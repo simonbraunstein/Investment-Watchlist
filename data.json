@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26 05:38",
+  "updated": "2026-12-27 05:29",
   "regime": "BULL",
   "spy_ret12": 7.2,
-  "last_daily": "2026-12-26",
+  "last_daily": "2026-12-27",
   "stocks": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "_gm": 64.05609780472368,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -90,7 +90,7 @@
       "a_eps_estimate": 0.8224,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 2,
@@ -119,7 +119,7 @@
       "_gm": 80.71598041865633,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -96,
+      "days_to_earnings": -97,
       "next_earnings": "2026-09-21",
       "target_avg": null,
       "upside": null,
@@ -178,7 +178,7 @@
       "a_eps_estimate": 21.4019,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-21",
-      "a_days_to_earnings": -96
+      "a_days_to_earnings": -97
     },
     {
       "rank": 3,
@@ -207,7 +207,7 @@
       "_gm": 71.47372580007902,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -266,7 +266,7 @@
       "a_eps_estimate": 14.8274,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 4,
@@ -293,9 +293,9 @@
       "_sma200": 45.45164996150001,
       "_roic": 8.802276078768454,
       "_gm": 37.797128736173214,
-      "delta1": -0.1,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -116,
+      "days_to_earnings": -117,
       "next_earnings": "2026-09-01",
       "target_avg": null,
       "upside": null,
@@ -354,7 +354,7 @@
       "a_eps_estimate": 0.5396,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-01",
-      "a_days_to_earnings": -116
+      "a_days_to_earnings": -117
     },
     {
       "rank": 5,
@@ -383,7 +383,7 @@
       "_gm": 19.158392122523832,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe5 Weak Sell",
-      "days_to_earnings": -123,
+      "days_to_earnings": -124,
       "next_earnings": "2026-08-25",
       "target_avg": null,
       "upside": null,
@@ -442,7 +442,7 @@
       "a_eps_estimate": 0.718,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-08-25",
-      "a_days_to_earnings": -123
+      "a_days_to_earnings": -124
     },
     {
       "rank": 6,
@@ -471,7 +471,7 @@
       "_gm": 48.85053022679774,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -530,7 +530,7 @@
       "a_eps_estimate": 2.4132,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 7,
@@ -559,7 +559,7 @@
       "_gm": 32.324716130535755,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -618,7 +618,7 @@
       "a_eps_estimate": 0.2651,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 8,
@@ -647,7 +647,7 @@
       "_gm": 19.999471542567246,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -114,
+      "days_to_earnings": -115,
       "next_earnings": "2026-09-03",
       "target_avg": null,
       "upside": null,
@@ -706,7 +706,7 @@
       "a_eps_estimate": 2.9985,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-09-03",
-      "a_days_to_earnings": -114
+      "a_days_to_earnings": -115
     },
     {
       "rank": 9,
@@ -735,7 +735,7 @@
       "_gm": 45.57605576055761,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -163,
+      "days_to_earnings": -164,
       "next_earnings": "2026-07-16",
       "target_avg": null,
       "upside": null,
@@ -794,7 +794,7 @@
       "a_eps_estimate": 3.544,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-16",
-      "a_days_to_earnings": -163
+      "a_days_to_earnings": -164
     },
     {
       "rank": 10,
@@ -993,7 +993,7 @@
       "_gm": 64.52427951046191,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -1052,7 +1052,7 @@
       "a_eps_estimate": 1.0559,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 13,
@@ -1251,7 +1251,7 @@
       "_gm": 74.66899972049073,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -123,
+      "days_to_earnings": -124,
       "next_earnings": "2026-08-25",
       "target_avg": null,
       "upside": null,
@@ -1309,7 +1309,7 @@
       "a_eps_estimate": 0.2722,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-25",
-      "a_days_to_earnings": -123
+      "a_days_to_earnings": -124
     },
     {
       "rank": 16,
@@ -1338,7 +1338,7 @@
       "_gm": 24.12640753464128,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -1397,7 +1397,7 @@
       "a_eps_estimate": 6.8725,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 17,
@@ -1426,7 +1426,7 @@
       "_gm": 22.982616076200056,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -1485,7 +1485,7 @@
       "a_eps_estimate": 1.5703,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 18,
@@ -1599,7 +1599,7 @@
       "_gm": 74.18315389962986,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -1658,7 +1658,7 @@
       "a_eps_estimate": 1.6193,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 20,
@@ -1772,7 +1772,7 @@
       "_gm": 68.53685781603477,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -115,
+      "days_to_earnings": -116,
       "next_earnings": "2026-09-02",
       "target_avg": null,
       "upside": null,
@@ -1831,7 +1831,7 @@
       "a_eps_estimate": 2.4458,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-09-02",
-      "a_days_to_earnings": -115
+      "a_days_to_earnings": -116
     },
     {
       "rank": 22,
@@ -1860,7 +1860,7 @@
       "_gm": 36.88162219037268,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -1919,7 +1919,7 @@
       "a_eps_estimate": 0.9526,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 23,
@@ -1948,7 +1948,7 @@
       "_gm": 15.010977820445211,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -2007,7 +2007,7 @@
       "a_eps_estimate": 2.082,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 24,
@@ -2036,7 +2036,7 @@
       "_gm": 70.72207773796313,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -2095,7 +2095,7 @@
       "a_eps_estimate": 0.2887,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 25,
@@ -2124,7 +2124,7 @@
       "_gm": 44.41907026215354,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -2182,7 +2182,7 @@
       "a_eps_estimate": 0.7601,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 26,
@@ -2211,7 +2211,7 @@
       "_gm": 55.38108739872296,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -2270,7 +2270,7 @@
       "a_eps_estimate": 0.5202,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 27,
@@ -2384,7 +2384,7 @@
       "_gm": 52.82958799778372,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -164,
+      "days_to_earnings": -165,
       "next_earnings": "2026-07-15",
       "target_avg": null,
       "upside": null,
@@ -2443,7 +2443,7 @@
       "a_eps_estimate": 6.6744,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-15",
-      "a_days_to_earnings": -164
+      "a_days_to_earnings": -165
     },
     {
       "rank": 29,
@@ -2472,7 +2472,7 @@
       "_gm": 34.97220175497354,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -145,
+      "days_to_earnings": -146,
       "next_earnings": "2026-08-03",
       "target_avg": null,
       "upside": null,
@@ -2531,7 +2531,7 @@
       "a_eps_estimate": 3.3704,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-03",
-      "a_days_to_earnings": -145
+      "a_days_to_earnings": -146
     },
     {
       "rank": 30,
@@ -2560,7 +2560,7 @@
       "_gm": 76.06712005937915,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -131,
+      "days_to_earnings": -132,
       "next_earnings": "2026-08-17",
       "target_avg": null,
       "upside": null,
@@ -2619,7 +2619,7 @@
       "a_eps_estimate": 0.5684,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-17",
-      "a_days_to_earnings": -131
+      "a_days_to_earnings": -132
     },
     {
       "rank": 31,
@@ -2648,7 +2648,7 @@
       "_gm": 11.585534716881787,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -2707,7 +2707,7 @@
       "a_eps_estimate": 2.0752,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 32,
@@ -2736,7 +2736,7 @@
       "_gm": 31.282248858901838,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -2795,7 +2795,7 @@
       "a_eps_estimate": 1.3887,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 33,
@@ -2824,7 +2824,7 @@
       "_gm": 48.402195892254525,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -2882,7 +2882,7 @@
       "a_eps_estimate": 0.6827,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 34,
@@ -2911,7 +2911,7 @@
       "_gm": 49.988387621204204,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -2970,7 +2970,7 @@
       "a_eps_estimate": 2.7176,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 35,
@@ -2999,7 +2999,7 @@
       "_gm": 51.017743391989846,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -122,
+      "days_to_earnings": -123,
       "next_earnings": "2026-08-26",
       "target_avg": null,
       "upside": null,
@@ -3058,7 +3058,7 @@
       "a_eps_estimate": 0.8076,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-26",
-      "a_days_to_earnings": -122
+      "a_days_to_earnings": -123
     },
     {
       "rank": 36,
@@ -3087,7 +3087,7 @@
       "_gm": 43.33286422592213,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -3146,7 +3146,7 @@
       "a_eps_estimate": 1.0348,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 37,
@@ -3175,7 +3175,7 @@
       "_gm": 36.04103759487083,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -3234,7 +3234,7 @@
       "a_eps_estimate": 1.9225,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 38,
@@ -3263,7 +3263,7 @@
       "_gm": 79.95549081775629,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -3322,7 +3322,7 @@
       "a_eps_estimate": 0.5179,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 39,
@@ -3351,7 +3351,7 @@
       "_gm": 51.09037647824672,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -3410,7 +3410,7 @@
       "a_eps_estimate": 4.4449,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 40,
@@ -3439,7 +3439,7 @@
       "_gm": 50.3855850010476,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -3498,7 +3498,7 @@
       "a_eps_estimate": 0.3025,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 41,
@@ -3527,7 +3527,7 @@
       "_gm": 37.686729520267455,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -3585,7 +3585,7 @@
       "a_eps_estimate": 1.2736,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 42,
@@ -3614,7 +3614,7 @@
       "_gm": 36.3170705480992,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -3673,7 +3673,7 @@
       "a_eps_estimate": 1.0086,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 43,
@@ -3702,7 +3702,7 @@
       "_gm": 19.327130810714582,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -3761,7 +3761,7 @@
       "a_eps_estimate": 5.9546,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 44,
@@ -3790,7 +3790,7 @@
       "_gm": 59.35057125676488,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -3848,7 +3848,7 @@
       "a_eps_estimate": 0.7602,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 45,
@@ -3877,7 +3877,7 @@
       "_gm": 53.35581076809609,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -3936,7 +3936,7 @@
       "a_eps_estimate": 1.5502,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 46,
@@ -3965,7 +3965,7 @@
       "_gm": 58.028220360750005,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -4024,7 +4024,7 @@
       "a_eps_estimate": 1.0948,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 47,
@@ -4053,7 +4053,7 @@
       "_gm": 97.54065040650407,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -152,
+      "days_to_earnings": -153,
       "next_earnings": "2026-07-27",
       "target_avg": null,
       "upside": null,
@@ -4112,7 +4112,7 @@
       "a_eps_estimate": 0.5876,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-27",
-      "a_days_to_earnings": -152
+      "a_days_to_earnings": -153
     },
     {
       "rank": 48,
@@ -4141,7 +4141,7 @@
       "_gm": 20.503575035517454,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -115,
+      "days_to_earnings": -116,
       "next_earnings": "2026-09-02",
       "target_avg": null,
       "upside": null,
@@ -4200,7 +4200,7 @@
       "a_eps_estimate": 2.3331,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-02",
-      "a_days_to_earnings": -115
+      "a_days_to_earnings": -116
     },
     {
       "rank": 49,
@@ -4314,7 +4314,7 @@
       "_gm": 75.68822028679512,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -4373,7 +4373,7 @@
       "a_eps_estimate": 0.5464,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 51,
@@ -4402,7 +4402,7 @@
       "_gm": 58.2235431457569,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -4461,7 +4461,7 @@
       "a_eps_estimate": 2.124,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 52,
@@ -4490,7 +4490,7 @@
       "_gm": 9.225677254269344,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -94,
+      "days_to_earnings": -95,
       "next_earnings": "2026-09-23",
       "target_avg": null,
       "upside": null,
@@ -4549,7 +4549,7 @@
       "a_eps_estimate": 3.1303,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-23",
-      "a_days_to_earnings": -94
+      "a_days_to_earnings": -95
     },
     {
       "rank": 53,
@@ -4578,7 +4578,7 @@
       "_gm": 17.69368586209985,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -4637,7 +4637,7 @@
       "a_eps_estimate": 2.8248,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 54,
@@ -4666,7 +4666,7 @@
       "_gm": 29.02182516351333,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -4724,7 +4724,7 @@
       "a_eps_estimate": 0.1339,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 55,
@@ -4753,7 +4753,7 @@
       "_gm": 19.702739337988568,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe5 Weak Sell",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -4812,7 +4812,7 @@
       "a_eps_estimate": 0.6936,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 56,
@@ -4926,7 +4926,7 @@
       "_gm": 16.074933905978668,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -4985,7 +4985,7 @@
       "a_eps_estimate": -0.6127,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 58,
@@ -5014,7 +5014,7 @@
       "_gm": 4.1103372911115095,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -5073,7 +5073,7 @@
       "a_eps_estimate": 4.8599,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 59,
@@ -5102,7 +5102,7 @@
       "_gm": 37.73599445172228,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -5161,7 +5161,7 @@
       "a_eps_estimate": 0.9499,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 60,
@@ -5274,7 +5274,7 @@
       "_gm": 41.66887856668878,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -5332,7 +5332,7 @@
       "a_eps_estimate": 2.3335,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 62,
@@ -5361,7 +5361,7 @@
       "_gm": 68.62967157417893,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -5420,7 +5420,7 @@
       "a_eps_estimate": -0.7831,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 63,
@@ -5449,7 +5449,7 @@
       "_gm": 37.07239149068807,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -5508,7 +5508,7 @@
       "a_eps_estimate": 1.1287,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 64,
@@ -5622,7 +5622,7 @@
       "_gm": 35.30129397412052,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -82,
+      "days_to_earnings": -83,
       "next_earnings": "2026-10-05",
       "target_avg": null,
       "upside": null,
@@ -5680,7 +5680,7 @@
       "a_eps_estimate": -0.0077,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-10-05",
-      "a_days_to_earnings": -82
+      "a_days_to_earnings": -83
     },
     {
       "rank": 66,
@@ -5709,7 +5709,7 @@
       "_gm": 88.45983996043172,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -5768,7 +5768,7 @@
       "a_eps_estimate": 0.202,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 67,
@@ -5797,7 +5797,7 @@
       "_gm": 37.68547374296479,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -5856,7 +5856,7 @@
       "a_eps_estimate": 8.0662,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 68,
@@ -5885,7 +5885,7 @@
       "_gm": 22.984045695486312,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -5944,7 +5944,7 @@
       "a_eps_estimate": 2.0517,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 69,
@@ -5973,7 +5973,7 @@
       "_gm": 45.87503233784062,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -158,
+      "days_to_earnings": -159,
       "next_earnings": "2026-07-21",
       "target_avg": null,
       "upside": null,
@@ -6032,7 +6032,7 @@
       "a_eps_estimate": 2.0982,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-21",
-      "a_days_to_earnings": -158
+      "a_days_to_earnings": -159
     },
     {
       "rank": 70,
@@ -6061,7 +6061,7 @@
       "_gm": 49.0185387131952,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -148,
+      "days_to_earnings": -149,
       "next_earnings": "2026-07-31",
       "target_avg": null,
       "upside": null,
@@ -6120,7 +6120,7 @@
       "a_eps_estimate": 0.9287,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-31",
-      "a_days_to_earnings": -148
+      "a_days_to_earnings": -149
     },
     {
       "rank": 71,
@@ -6149,7 +6149,7 @@
       "_gm": 39.528655384383086,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -6208,7 +6208,7 @@
       "a_eps_estimate": 0.0768,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 72,
@@ -6237,7 +6237,7 @@
       "_gm": 68.03521192166075,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -116,
+      "days_to_earnings": -117,
       "next_earnings": "2026-09-01",
       "target_avg": null,
       "upside": null,
@@ -6296,7 +6296,7 @@
       "a_eps_estimate": 1.0497,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-01",
-      "a_days_to_earnings": -116
+      "a_days_to_earnings": -117
     },
     {
       "rank": 73,
@@ -6325,7 +6325,7 @@
       "_gm": 43.35935826710344,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -115,
+      "days_to_earnings": -116,
       "next_earnings": "2026-09-02",
       "target_avg": null,
       "upside": null,
@@ -6384,7 +6384,7 @@
       "a_eps_estimate": 1.4891,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-09-02",
-      "a_days_to_earnings": -115
+      "a_days_to_earnings": -116
     },
     {
       "rank": 74,
@@ -6413,7 +6413,7 @@
       "_gm": 50.00556235398821,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -6472,7 +6472,7 @@
       "a_eps_estimate": 2.9168,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 75,
@@ -6501,7 +6501,7 @@
       "_gm": 50.46900724797688,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -6560,7 +6560,7 @@
       "a_eps_estimate": 1.3914,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 76,
@@ -6589,7 +6589,7 @@
       "_gm": 38.118811881188115,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -6647,7 +6647,7 @@
       "a_eps_estimate": 4.7571,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 77,
@@ -6676,7 +6676,7 @@
       "_gm": 9.196102314250913,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -6735,7 +6735,7 @@
       "a_eps_estimate": 0.8915,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 78,
@@ -6764,7 +6764,7 @@
       "_gm": 12.727849104453954,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -6822,7 +6822,7 @@
       "a_eps_estimate": -0.0469,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 79,
@@ -6851,7 +6851,7 @@
       "_gm": 62.26834962790019,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -155,
+      "days_to_earnings": -156,
       "next_earnings": "2026-07-24",
       "target_avg": null,
       "upside": null,
@@ -6910,7 +6910,7 @@
       "a_eps_estimate": 0.9692,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-24",
-      "a_days_to_earnings": -155
+      "a_days_to_earnings": -156
     },
     {
       "rank": 80,
@@ -6939,7 +6939,7 @@
       "_gm": 61.00749680014628,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -6998,7 +6998,7 @@
       "a_eps_estimate": 1.585,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 81,
@@ -7027,7 +7027,7 @@
       "_gm": 51.177218723826655,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -7086,7 +7086,7 @@
       "a_eps_estimate": 1.888,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 82,
@@ -7113,9 +7113,9 @@
       "_sma200": 16.17634998,
       "_roic": null,
       "_gm": 67.83983213242117,
-      "delta1": 1.3,
+      "delta1": 0.0,
       "consensus": "\ud83d\udd34 Sell",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -7173,7 +7173,7 @@
       "a_eps_estimate": -0.1717,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 83,
@@ -7202,7 +7202,7 @@
       "_gm": 26.747827437666253,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -7261,7 +7261,7 @@
       "a_eps_estimate": 0.2958,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 84,
@@ -7290,7 +7290,7 @@
       "_gm": 61.301452279896516,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -7349,7 +7349,7 @@
       "a_eps_estimate": 0.9324,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 85,
@@ -7378,7 +7378,7 @@
       "_gm": 48.468852569959054,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -7437,7 +7437,7 @@
       "a_eps_estimate": 1.2464,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 86,
@@ -7466,7 +7466,7 @@
       "_gm": 75.45513738397997,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -145,
+      "days_to_earnings": -146,
       "next_earnings": "2026-08-03",
       "target_avg": null,
       "upside": null,
@@ -7525,7 +7525,7 @@
       "a_eps_estimate": 1.815,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-03",
-      "a_days_to_earnings": -145
+      "a_days_to_earnings": -146
     },
     {
       "rank": 87,
@@ -7554,7 +7554,7 @@
       "_gm": 79.5917357941297,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -152,
+      "days_to_earnings": -153,
       "next_earnings": "2026-07-27",
       "target_avg": null,
       "upside": null,
@@ -7613,7 +7613,7 @@
       "a_eps_estimate": 0.6536,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-27",
-      "a_days_to_earnings": -152
+      "a_days_to_earnings": -153
     },
     {
       "rank": 88,
@@ -7642,7 +7642,7 @@
       "_gm": 37.496096263919114,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -7701,7 +7701,7 @@
       "a_eps_estimate": 1.4251,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 89,
@@ -7730,7 +7730,7 @@
       "_gm": 35.96519291061488,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -7789,7 +7789,7 @@
       "a_eps_estimate": 0.6968,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 90,
@@ -7903,7 +7903,7 @@
       "_gm": 47.716913810993795,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -7962,7 +7962,7 @@
       "a_eps_estimate": 0.8657,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 92,
@@ -7989,9 +7989,9 @@
       "_sma200": 944.1801984900001,
       "_roic": null,
       "_gm": 19.79352737207103,
-      "delta1": -0.1,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -157,
+      "days_to_earnings": -158,
       "next_earnings": "2026-07-22",
       "target_avg": null,
       "upside": null,
@@ -8050,7 +8050,7 @@
       "a_eps_estimate": 1.8385,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-22",
-      "a_days_to_earnings": -157
+      "a_days_to_earnings": -158
     },
     {
       "rank": 93,
@@ -8079,7 +8079,7 @@
       "_gm": 32.88984101928064,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -141,
+      "days_to_earnings": -142,
       "next_earnings": "2026-08-07",
       "target_avg": null,
       "upside": null,
@@ -8138,7 +8138,7 @@
       "a_eps_estimate": 1.3526,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-07",
-      "a_days_to_earnings": -141
+      "a_days_to_earnings": -142
     },
     {
       "rank": 94,
@@ -8167,7 +8167,7 @@
       "_gm": 26.559994997671907,
       "delta1": 0.0,
       "consensus": "\ud83d\udd34 Sell",
-      "days_to_earnings": -148,
+      "days_to_earnings": -149,
       "next_earnings": "2026-07-31",
       "target_avg": null,
       "upside": null,
@@ -8226,7 +8226,7 @@
       "a_eps_estimate": 4.029,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-31",
-      "a_days_to_earnings": -148
+      "a_days_to_earnings": -149
     },
     {
       "rank": 95,
@@ -8341,7 +8341,7 @@
       "_gm": 55.392206903276005,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -8400,7 +8400,7 @@
       "a_eps_estimate": 0.4699,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 97,
@@ -8429,7 +8429,7 @@
       "_gm": 29.833161137259403,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -8487,7 +8487,7 @@
       "a_eps_estimate": 0.0884,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 98,
@@ -8516,7 +8516,7 @@
       "_gm": 55.24657231313578,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -8575,7 +8575,7 @@
       "a_eps_estimate": 0.6426,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 99,
@@ -8604,7 +8604,7 @@
       "_gm": 9.602532240615181,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -157,
+      "days_to_earnings": -158,
       "next_earnings": "2026-07-22",
       "target_avg": null,
       "upside": null,
@@ -8662,7 +8662,7 @@
       "a_eps_estimate": 2.446,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-22",
-      "a_days_to_earnings": -157
+      "a_days_to_earnings": -158
     },
     {
       "rank": 100,
@@ -8689,9 +8689,9 @@
       "_sma200": 7.135024997999999,
       "_roic": 9.62840368873898,
       "_gm": 20.234763181114683,
-      "delta1": -0.3,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -8750,7 +8750,7 @@
       "a_eps_estimate": 45.5109,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 101,
@@ -8779,7 +8779,7 @@
       "_gm": 37.587438064704166,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -148,
+      "days_to_earnings": -149,
       "next_earnings": "2026-07-31",
       "target_avg": null,
       "upside": null,
@@ -8838,7 +8838,7 @@
       "a_eps_estimate": 2.7676,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-07-31",
-      "a_days_to_earnings": -148
+      "a_days_to_earnings": -149
     },
     {
       "rank": 102,
@@ -8867,7 +8867,7 @@
       "_gm": 36.16094250512384,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -8926,7 +8926,7 @@
       "a_eps_estimate": 2.6069,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 103,
@@ -8955,7 +8955,7 @@
       "_gm": 10.821604097086885,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -9014,7 +9014,7 @@
       "a_eps_estimate": 0.6349,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 104,
@@ -9043,7 +9043,7 @@
       "_gm": 49.715348122829546,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -9102,7 +9102,7 @@
       "a_eps_estimate": 1.4436,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 105,
@@ -9131,7 +9131,7 @@
       "_gm": 34.82084155161078,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -9190,7 +9190,7 @@
       "a_eps_estimate": 1.4502,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 106,
@@ -9219,7 +9219,7 @@
       "_gm": 12.058042595775932,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -152,
+      "days_to_earnings": -153,
       "next_earnings": "2026-07-27",
       "target_avg": null,
       "upside": null,
@@ -9278,7 +9278,7 @@
       "a_eps_estimate": 2.0897,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-27",
-      "a_days_to_earnings": -152
+      "a_days_to_earnings": -153
     },
     {
       "rank": 107,
@@ -9305,9 +9305,9 @@
       "_sma200": 94.24014996000001,
       "_roic": 17.252262164583836,
       "_gm": 41.05960264900662,
-      "delta1": -0.1,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -163,
+      "days_to_earnings": -164,
       "next_earnings": "2026-07-16",
       "target_avg": null,
       "upside": null,
@@ -9366,7 +9366,7 @@
       "a_eps_estimate": 0.7933,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-16",
-      "a_days_to_earnings": -163
+      "a_days_to_earnings": -164
     },
     {
       "rank": 108,
@@ -9395,7 +9395,7 @@
       "_gm": 18.380135510907454,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -9454,7 +9454,7 @@
       "a_eps_estimate": 2.5928,
       "a_eps_streak": 2,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 109,
@@ -9565,7 +9565,7 @@
       "_gm": 22.913121301890776,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -145,
+      "days_to_earnings": -146,
       "next_earnings": "2026-08-03",
       "target_avg": null,
       "upside": null,
@@ -9624,7 +9624,7 @@
       "a_eps_estimate": 0.9443,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-03",
-      "a_days_to_earnings": -145
+      "a_days_to_earnings": -146
     },
     {
       "rank": 111,
@@ -9651,9 +9651,9 @@
       "_sma200": 149.40434985,
       "_roic": 6.488568945679643,
       "_gm": 39.56844024372691,
-      "delta1": -0.1,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -9712,7 +9712,7 @@
       "a_eps_estimate": 2.6164,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 112,
@@ -9741,7 +9741,7 @@
       "_gm": 5.82212147688484,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -9799,7 +9799,7 @@
       "a_eps_estimate": 1.5661,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 113,
@@ -9828,7 +9828,7 @@
       "_gm": 57.371473477049705,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -9887,7 +9887,7 @@
       "a_eps_estimate": 2.2426,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 114,
@@ -9916,7 +9916,7 @@
       "_gm": 12.537328212943255,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -9975,7 +9975,7 @@
       "a_eps_estimate": 1.0005,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 115,
@@ -10004,7 +10004,7 @@
       "_gm": 39.953544665464385,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -10062,7 +10062,7 @@
       "a_eps_estimate": 0.2348,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 116,
@@ -10091,7 +10091,7 @@
       "_gm": 37.92813178156881,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -10149,7 +10149,7 @@
       "a_eps_estimate": -0.6045,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 117,
@@ -10178,7 +10178,7 @@
       "_gm": 53.10296846011132,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -10236,7 +10236,7 @@
       "a_eps_estimate": 2.6128,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 118,
@@ -10265,7 +10265,7 @@
       "_gm": 35.31636040105396,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -10324,7 +10324,7 @@
       "a_eps_estimate": 3.9624,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 119,
@@ -10353,7 +10353,7 @@
       "_gm": 37.203990884903035,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -10412,7 +10412,7 @@
       "a_eps_estimate": 3.4035,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 120,
@@ -10439,9 +10439,9 @@
       "_sma200": 237.86180072,
       "_roic": 14.689405083372312,
       "_gm": 63.29348537451951,
-      "delta1": -0.2,
+      "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -10499,7 +10499,7 @@
       "a_eps_estimate": 0.6677,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 121,
@@ -10528,7 +10528,7 @@
       "_gm": 11.990936625543487,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -131,
+      "days_to_earnings": -132,
       "next_earnings": "2026-08-17",
       "target_avg": null,
       "upside": null,
@@ -10587,7 +10587,7 @@
       "a_eps_estimate": 3.666,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-08-17",
-      "a_days_to_earnings": -131
+      "a_days_to_earnings": -132
     },
     {
       "rank": 122,
@@ -10616,7 +10616,7 @@
       "_gm": 39.7669541607976,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -156,
+      "days_to_earnings": -157,
       "next_earnings": "2026-07-23",
       "target_avg": null,
       "upside": null,
@@ -10675,7 +10675,7 @@
       "a_eps_estimate": 2.2856,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-23",
-      "a_days_to_earnings": -156
+      "a_days_to_earnings": -157
     },
     {
       "rank": 123,
@@ -10704,7 +10704,7 @@
       "_gm": 25.59492251576332,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -10763,7 +10763,7 @@
       "a_eps_estimate": 0.7548,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 124,
@@ -10792,7 +10792,7 @@
       "_gm": 71.7485653241724,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -124,
+      "days_to_earnings": -125,
       "next_earnings": "2026-08-24",
       "target_avg": null,
       "upside": null,
@@ -10850,7 +10850,7 @@
       "a_eps_estimate": 1.1945,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-24",
-      "a_days_to_earnings": -124
+      "a_days_to_earnings": -125
     },
     {
       "rank": 125,
@@ -10964,7 +10964,7 @@
       "_gm": 9.934696862014029,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -11022,7 +11022,7 @@
       "a_eps_estimate": -0.1032,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 127,
@@ -11051,7 +11051,7 @@
       "_gm": 62.057497871640344,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -102,
+      "days_to_earnings": -103,
       "next_earnings": "2026-09-15",
       "target_avg": null,
       "upside": null,
@@ -11109,7 +11109,7 @@
       "a_eps_estimate": -0.3062,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-09-15",
-      "a_days_to_earnings": -102
+      "a_days_to_earnings": -103
     },
     {
       "rank": 128,
@@ -11138,7 +11138,7 @@
       "_gm": 25.861038304133903,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -11196,7 +11196,7 @@
       "a_eps_estimate": 0.5189,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 129,
@@ -11296,7 +11296,7 @@
       "_gm": 7.358846543403571,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -130,
+      "days_to_earnings": -131,
       "next_earnings": "2026-08-18",
       "target_avg": null,
       "upside": null,
@@ -11354,7 +11354,7 @@
       "a_eps_estimate": -0.1557,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-18",
-      "a_days_to_earnings": -130
+      "a_days_to_earnings": -131
     },
     {
       "rank": 131,
@@ -11383,7 +11383,7 @@
       "_gm": 24.477943628802265,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -11441,7 +11441,7 @@
       "a_eps_estimate": -0.0343,
       "a_eps_streak": 3,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 132,
@@ -11470,7 +11470,7 @@
       "_gm": 50.92873467691668,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -11528,7 +11528,7 @@
       "a_eps_estimate": -0.1825,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 133,
@@ -11557,7 +11557,7 @@
       "_gm": 62.323993963284664,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -122,
+      "days_to_earnings": -123,
       "next_earnings": "2026-08-26",
       "target_avg": null,
       "upside": null,
@@ -11615,7 +11615,7 @@
       "a_eps_estimate": -0.1932,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-26",
-      "a_days_to_earnings": -122
+      "a_days_to_earnings": -123
     },
     {
       "rank": 134,
@@ -11704,7 +11704,7 @@
       "_gm": 10.734135104093783,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -11763,7 +11763,7 @@
       "a_eps_estimate": 0.8611,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 136,
@@ -11792,7 +11792,7 @@
       "_gm": -25.670443457300582,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -11850,7 +11850,7 @@
       "a_eps_estimate": -0.0032,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 137,
@@ -11879,7 +11879,7 @@
       "_gm": 30.756167790883232,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -11937,7 +11937,7 @@
       "a_eps_estimate": -0.2651,
       "a_eps_streak": 4,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 138,
@@ -11966,7 +11966,7 @@
       "_gm": 50.459812285313426,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -12025,7 +12025,7 @@
       "a_eps_estimate": 0.6967,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 139,
@@ -12054,7 +12054,7 @@
       "_gm": 26.186761756184534,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -12113,7 +12113,7 @@
       "a_eps_estimate": 0.5572,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 140,
@@ -12142,7 +12142,7 @@
       "_gm": 27.865929643103414,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -148,
+      "days_to_earnings": -149,
       "next_earnings": "2026-07-31",
       "target_avg": null,
       "upside": null,
@@ -12201,7 +12201,7 @@
       "a_eps_estimate": 0.3654,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-31",
-      "a_days_to_earnings": -148
+      "a_days_to_earnings": -149
     },
     {
       "rank": 141,
@@ -12281,7 +12281,7 @@
       "_gm": 19.379415882525315,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -144,
+      "days_to_earnings": -145,
       "next_earnings": "2026-08-04",
       "target_avg": null,
       "upside": null,
@@ -12340,7 +12340,7 @@
       "a_eps_estimate": 1.7967,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-04",
-      "a_days_to_earnings": -144
+      "a_days_to_earnings": -145
     },
     {
       "rank": 143,
@@ -12369,7 +12369,7 @@
       "_gm": 28.39887113627636,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -12427,7 +12427,7 @@
       "a_eps_estimate": -0.2392,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 144,
@@ -12456,7 +12456,7 @@
       "_gm": 100.0,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -12514,7 +12514,7 @@
       "a_eps_estimate": -0.0996,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 145,
@@ -12543,7 +12543,7 @@
       "_gm": 25.794072084421842,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -151,
+      "days_to_earnings": -152,
       "next_earnings": "2026-07-28",
       "target_avg": null,
       "upside": null,
@@ -12601,7 +12601,7 @@
       "a_eps_estimate": -0.1292,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-28",
-      "a_days_to_earnings": -151
+      "a_days_to_earnings": -152
     },
     {
       "rank": 146,
@@ -12630,7 +12630,7 @@
       "_gm": 100.0,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -12688,7 +12688,7 @@
       "a_eps_estimate": -0.051,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 147,
@@ -12717,7 +12717,7 @@
       "_gm": 53.86739575936383,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -12775,7 +12775,7 @@
       "a_eps_estimate": -0.0408,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 148,
@@ -12804,7 +12804,7 @@
       "_gm": 9.833406690495652,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -141,
+      "days_to_earnings": -142,
       "next_earnings": "2026-08-07",
       "target_avg": null,
       "upside": null,
@@ -12863,7 +12863,7 @@
       "a_eps_estimate": -0.4325,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-07",
-      "a_days_to_earnings": -141
+      "a_days_to_earnings": -142
     },
     {
       "rank": 149,
@@ -12892,7 +12892,7 @@
       "_gm": -20.997276613463804,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -12950,7 +12950,7 @@
       "a_eps_estimate": -0.2101,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 150,
@@ -12979,7 +12979,7 @@
       "_gm": 80.26211204363831,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -152,
+      "days_to_earnings": -153,
       "next_earnings": "2026-07-27",
       "target_avg": null,
       "upside": null,
@@ -13037,7 +13037,7 @@
       "a_eps_estimate": -2.1963,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-27",
-      "a_days_to_earnings": -152
+      "a_days_to_earnings": -153
     },
     {
       "rank": 151,
@@ -13066,7 +13066,7 @@
       "_gm": 30.919654130771814,
       "delta1": 0.0,
       "consensus": "\ud83d\udd34 Sell",
-      "days_to_earnings": -114,
+      "days_to_earnings": -115,
       "next_earnings": "2026-09-03",
       "target_avg": null,
       "upside": null,
@@ -13124,7 +13124,7 @@
       "a_eps_estimate": -0.384,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-09-03",
-      "a_days_to_earnings": -114
+      "a_days_to_earnings": -115
     },
     {
       "rank": 152,
@@ -13153,7 +13153,7 @@
       "_gm": 14.597544338335608,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -135,
+      "days_to_earnings": -136,
       "next_earnings": "2026-08-13",
       "target_avg": null,
       "upside": null,
@@ -13211,7 +13211,7 @@
       "a_eps_estimate": -0.9157,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-13",
-      "a_days_to_earnings": -135
+      "a_days_to_earnings": -136
     },
     {
       "rank": 153,
@@ -13240,7 +13240,7 @@
       "_gm": 39.85022585719937,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -13298,7 +13298,7 @@
       "a_eps_estimate": -0.0656,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 154,
@@ -13327,7 +13327,7 @@
       "_gm": -0.1918842550121238,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -13385,7 +13385,7 @@
       "a_eps_estimate": -0.4401,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 155,
@@ -13414,7 +13414,7 @@
       "_gm": 30.043557925457797,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -149,
+      "days_to_earnings": -150,
       "next_earnings": "2026-07-30",
       "target_avg": null,
       "upside": null,
@@ -13472,7 +13472,7 @@
       "a_eps_estimate": -0.0495,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-30",
-      "a_days_to_earnings": -149
+      "a_days_to_earnings": -150
     },
     {
       "rank": 156,
@@ -13501,7 +13501,7 @@
       "_gm": 11.879543224698216,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -142,
+      "days_to_earnings": -143,
       "next_earnings": "2026-08-06",
       "target_avg": null,
       "upside": null,
@@ -13559,7 +13559,7 @@
       "a_eps_estimate": -0.0716,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-06",
-      "a_days_to_earnings": -142
+      "a_days_to_earnings": -143
     },
     {
       "rank": 157,
@@ -13588,7 +13588,7 @@
       "_gm": 45.355704697986575,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -95,
+      "days_to_earnings": -96,
       "next_earnings": "2026-09-22",
       "target_avg": null,
       "upside": null,
@@ -13646,7 +13646,7 @@
       "a_eps_estimate": -0.0505,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-09-22",
-      "a_days_to_earnings": -95
+      "a_days_to_earnings": -96
     },
     {
       "rank": 158,
@@ -13760,7 +13760,7 @@
       "_gm": 36.31309762063598,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -143,
+      "days_to_earnings": -144,
       "next_earnings": "2026-08-05",
       "target_avg": null,
       "upside": null,
@@ -13818,7 +13818,7 @@
       "a_eps_estimate": -0.1287,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-05",
-      "a_days_to_earnings": -143
+      "a_days_to_earnings": -144
     },
     {
       "rank": 160,
@@ -13847,7 +13847,7 @@
       "_gm": -8.24508452694569,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -13905,7 +13905,7 @@
       "a_eps_estimate": -0.1326,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 161,
@@ -13934,7 +13934,7 @@
       "_gm": 20.70753849729591,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -13992,7 +13992,7 @@
       "a_eps_estimate": -0.5757,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 162,
@@ -14021,7 +14021,7 @@
       "_gm": 22.305595588696033,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -137,
+      "days_to_earnings": -138,
       "next_earnings": "2026-08-11",
       "target_avg": null,
       "upside": null,
@@ -14079,7 +14079,7 @@
       "a_eps_estimate": -0.0816,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-08-11",
-      "a_days_to_earnings": -137
+      "a_days_to_earnings": -138
     },
     {
       "rank": 163,
@@ -14108,7 +14108,7 @@
       "_gm": null,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe9 Buy",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -14166,7 +14166,7 @@
       "a_eps_estimate": -0.1966,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 164,
@@ -14195,7 +14195,7 @@
       "_gm": null,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe2 Strong Buy",
-      "days_to_earnings": -150,
+      "days_to_earnings": -151,
       "next_earnings": "2026-07-29",
       "target_avg": null,
       "upside": null,
@@ -14253,7 +14253,7 @@
       "a_eps_estimate": -1.0343,
       "a_eps_streak": 0,
       "a_next_earnings": "2026-07-29",
-      "a_days_to_earnings": -150
+      "a_days_to_earnings": -151
     },
     {
       "rank": 165,
@@ -14282,7 +14282,7 @@
       "_gm": 2.8073780324789723,
       "delta1": 0.0,
       "consensus": "\ud83d\udfe1 Hold",
-      "days_to_earnings": -138,
+      "days_to_earnings": -139,
       "next_earnings": "2026-08-10",
       "target_avg": null,
       "upside": null,
@@ -14340,7 +14340,7 @@
       "a_eps_estimate": -0.1633,
       "a_eps_streak": 1,
       "a_next_earnings": "2026-08-10",
-      "a_days_to_earnings": -138
+      "a_days_to_earnings": -139
     },
     {
       "rank": 166,
